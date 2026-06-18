@@ -1,0 +1,1 @@
+let api = " https://v6.exchangerate-api.com/v6/e118b59049a001ab8aaf4456/latest/USD";

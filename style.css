@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins',sans-serif;
+    border: none;
+    outline: none;
+}
+body{
+    background-color:#1A3263 ;
+}
+.wrapper{
+    width: 90%;
+    max-width: 35em;
+    background-color: #ffffff;
+    position: absolute;
+    transform: translate(-50%,-50%);
+    left: 50%;
+    top:50%;
+    padding: 2em;
+    border-radius: 0.8em;
+}
+.app-details{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.app-icon{
+    width: 9.37em;
+
+}
+.app-title{
+    font-size: 1.6em;
+    text-transform: uppercase;
+    margin-bottom: 1em;
+}
+label{
+    display: block;
+    font-weight: 600;
+
+}
+input#amount{
+    font-weight: 400;
+    font-size: 1.2em;
+    display: block;
+    width: 100%;
+    border-bottom: 2px solid #02002c;  
+    color: #613ab7;  
+    margin-bottom: 2em;
+    padding: 0.5em; 
+}
+input#amount:focus{
+    color: #071939;
+    border-color: #071939;
+}
+.dropdowns{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1em;
+}
+select{
+    width: 100%;
+    padding: 0.6em;
+    font-size: 1em;
+    border-radius: 0.2em;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("https://www.freeiconspng.com/uploads/white-down-arrow-png-2.png");
+    background-repeat: no-repeat;
+    background-position: right 15px top 50%, center;
+    background-size: 20px 20px;
+    background-color: #071939;
+    color: #ffffff;
+}
+select option{
+  background-color: #ffffff;
+  color: #02002c;  
+}
+button{
+    font-size: 1em;
+    width: 100%;
+    background-color: #071939 ;
+    padding: 1em 0;
+    margin-top: 2em;
+    border-radius: 0.3em;
+    color: #ffffff;
+    font-weight: 600;
+}
+#result{
+    font-size: 1.2em;
+    text-align: center;
+    margin-top: 1em;
+    color: #02002c;
+    background-color: #e5dbff;
+    padding: 0.8em 0;
+}
+#swap-button {
+    background-color: hsl(218, 78%, 13%);   /* same dark color */
+    color: #ffffff;              /* white text/icon */
+    font-size: 1.2em;            /* slightly larger for visibility */
+    font-weight: bold;
+    border-radius: 50%;          /* makes it circular */
+    width: 6em;                /* fixed size */
+    height: 2.5em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+/* Hover effect */
+#swap-button:hover {
+    background-color: #613ab7;   /* purple accent on hover */
+    transform: rotate(180deg);   /* rotate arrow for fun effect */
+}
